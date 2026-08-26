@@ -1,0 +1,17 @@
+node_modules/
+dist/
+
+# Flutter build and tool output
+personal_memory_app/.dart_tool/
+personal_memory_app/build/
+personal_memory_app/.flutter-plugins
+personal_memory_app/.flutter-plugins-dependencies
+personal_memory_app/.packages
+personal_memory_app/.pub-cache/
+personal_memory_app/ios/Pods/
+personal_memory_app/macos/Pods/
+
+# Local IDE and machine files
+.vscode/
+*.iml
+personal_memory_app/android/local.properties
